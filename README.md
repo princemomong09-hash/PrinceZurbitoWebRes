@@ -1,2 +1,0 @@
-# PrinceZurbitoWebRes
-WebResume
